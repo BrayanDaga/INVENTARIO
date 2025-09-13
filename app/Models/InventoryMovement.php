@@ -9,4 +9,6 @@ class InventoryMovement extends Model
 {
     /** @use HasFactory<\Database\Factories\InventoryMovementFactory> */
     use HasFactory;
+        protected $guarded = [];
+
 }
