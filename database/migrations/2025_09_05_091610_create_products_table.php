@@ -16,6 +16,7 @@ return new class extends Migration
             $table->string('name');
             $table->text('description')->nullable();
             $table->decimal('price', 8, 2);
+            $table->decimal('cost', 8, 2)->nullable();
             $table->integer('stock')->default(0);
             $table->unsignedBigInteger('category_id');
             $table->unsignedBigInteger('supplier_id');
